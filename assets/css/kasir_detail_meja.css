@@ -1,0 +1,231 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5f2;
+            color: #333;
+            min-height: 100vh;
+        }
+
+.main {
+            min-height: 100vh;
+        }
+
+        
+
+        .header {
+            background: #7b1e1e;
+            color: white;
+            padding: 24px 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 27px;
+        }
+
+        .header p {
+            margin: 7px 0 0;
+            opacity: .9;
+        }
+
+        .container {
+            padding: 30px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 25px;
+            text-decoration: none;
+            color: #7b1e1e;
+            font-weight: bold;
+        }
+
+        .session-info {
+            background: white;
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 18px rgba(0,0,0,.07);
+        }
+
+        .session-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .session-top h2 {
+            margin: 0;
+            color: #7b1e1e;
+        }
+
+        .session-meta {
+            margin-top: 12px;
+            color: #666;
+        }
+
+        .status {
+            padding: 9px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .status-siap {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-proses {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .order-card {
+            background: white;
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 18px rgba(0,0,0,.07);
+        }
+
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .order-header h3 {
+            margin: 0;
+            color: #7b1e1e;
+        }
+
+        .order-date {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .order-status {
+            display: inline-block;
+            margin-top: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .ready {
+            color: #16803c;
+        }
+
+        .processing {
+            color: #a66b00;
+        }
+
+        .cancelled {
+            color: #b42318;
+        }
+
+        .menu-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .menu-name {
+            font-weight: 600;
+        }
+
+        .menu-qty {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .menu-price {
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .summary {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 5px 18px rgba(0,0,0,.07);
+            margin-top: 25px;
+        }
+
+        .summary h2 {
+            margin-top: 0;
+            color: #7b1e1e;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+        }
+
+        .summary-total {
+            border-top: 2px solid #eee;
+            margin-top: 10px;
+            padding-top: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #7b1e1e;
+        }
+
+        .btn-bayar {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #7b1e1e;
+            color: white;
+            padding: 14px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .btn-bayar:hover {
+            background: #641818;
+        }
+
+        .warning {
+            background: #fff8e1;
+            border: 1px solid #ffe08a;
+            color: #765b00;
+            padding: 14px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .empty {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        
+
+        @media (max-width: 700px) {
+            
+            
+            .session-top,
+            .order-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }

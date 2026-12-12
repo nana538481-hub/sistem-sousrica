@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f3f0;
+    color: #333;
+    min-height: 100vh;
+}
+
+.main {
+    min-height: 100vh;
+    padding: 35px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    color: #7b1e1e;
+    font-size: 24px;
+}
+
+/* =========================
+   FILTER BULAN
+========================= */
+.filter-card {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-card label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.filter-card input[type="month"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-filter {
+    background: #7b1e1e;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-filter:hover {
+    background: #641818;
+}
+
+/* =========================
+   TABEL RIWAYAT
+========================= */
+.table-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    min-width: 850px;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    white-space: nowrap;
+}
+
+th {
+    background: #fbf7f5;
+    color: #7b1e1e;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #fdfaf8;
+}
+
+/* =========================
+   BADGE STATUS
+========================= */
+.badge-lunas {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* =========================
+   TOMBOL STRUK
+========================= */
+.btn-detail {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-detail:hover {
+    background: #1d4ed8;
+}
+
+/* =========================
+   POPUP MODAL STRUK (BLUR BACKGROUND)
+========================= */
+.struk-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(24, 20, 19, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    z-index: 9999;
+    animation: fadeInStruk 0.2s ease;
+}
+
+.struk-modal-overlay.show {
+    display: flex;
+}
+
+.struk-modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    height: 88vh;
+    max-height: 760px;
+    background: #f6f3f0;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.struk-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.12);
+    color: #292524;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: 0.2s;
+}
+
+.struk-modal-close:hover {
+    background: #7b1e1e;
+    color: #ffffff;
+}
+
+.struk-modal-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+}
+
+@keyframes fadeInStruk {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media print {
+    body > *:not(#strukModal) {
+        display: none !important;
+    }
+
+    #strukModal {
+        position: static !important;
+        background: white !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    .struk-modal-box {
+        width: 80mm !important;
+        max-width: none !important;
+        height: auto !important;
+        max-height: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        background: white !important;
+    }
+
+    .struk-modal-close {
+        display: none !important;
+    }
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+}
+
+.empty-state h3 {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width: 1000px) {
+    
+
+    .main {
+        
+        padding: 24px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    
+
+    .main {
+        
+        padding: 20px 12px;
+    }
+
+    .page-header h1 {
+        font-size: 21px;
+    }
+
+    .filter-card {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .filter-card input,
+    .btn-filter {
+        width: 100%;
+    }
+}

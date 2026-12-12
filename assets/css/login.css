@@ -1,0 +1,348 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.45),
+                    rgba(0, 0, 0, 0.45)
+                ),
+                url("../images/foto-background.webp");
+
+            background-size: cover;
+            background-position: center 35%;
+            background-repeat: no-repeat;
+        }
+
+        .login-container {
+            width: 900px;
+            max-width: 90%;
+            min-height: 520px;
+
+            display: flex;
+
+            background: white;
+
+            border-radius: 20px;
+            overflow: hidden;
+
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .login-left {
+            width: 45%;
+            position: relative;
+
+            background: linear-gradient(160deg, #862222 0%, #7b1e1e 55%, #621515 100%);
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            padding: 40px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .login-left::before {
+            content: "";
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 224, 178, 0.18) 0%, rgba(255, 224, 178, 0) 70%);
+            top: 44%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        .login-left img {
+            width: 360px;
+            max-width: 80%;
+            position: relative;
+            z-index: 1;
+
+            margin-bottom: 22px;
+            filter: drop-shadow(0 6px 18px rgba(255, 232, 196, 0.22));
+            opacity: 0;
+            transform: translateY(8px);
+            animation: logoReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .login-left p {
+            position: relative;
+            z-index: 1;
+            font-size: 14px;
+            line-height: 1.75;
+            letter-spacing: 0.25px;
+            color: rgba(255, 248, 238, 0.92);
+            text-shadow: 0 1px 10px rgba(255, 228, 185, 0.22);
+
+            background: linear-gradient(
+                110deg,
+                rgba(255, 246, 233, 0.82) 0%,
+                rgba(255, 246, 233, 0.82) 38%,
+                #ffffff 50%,
+                rgba(255, 246, 233, 0.82) 62%,
+                rgba(255, 246, 233, 0.82) 100%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0;
+            animation:
+                captionReveal 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards,
+                softLightSweep 4.8s ease-in-out 0.9s infinite;
+        }
+
+        @keyframes logoReveal {
+            from {
+                opacity: 0;
+                transform: translateY(10px) scale(0.98);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes captionReveal {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes softLightSweep {
+            0%, 100% {
+                background-position: 100% center;
+            }
+            50% {
+                background-position: 0% center;
+            }
+        }
+
+        .login-right {
+            width: 55%;
+
+            padding: 60px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-right h2 {
+            font-size: 30px;
+            color: #333;
+
+            margin-bottom: 10px;
+        }
+
+        .login-description {
+            color: #777;
+
+            margin-bottom: 35px;
+
+            font-size: 14px;
+        }
+
+        .error-message {
+            background: #fdeaea;
+            color: #a33;
+
+            padding: 12px 14px;
+
+            border-radius: 8px;
+
+            margin-bottom: 20px;
+
+            font-size: 13px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #444;
+
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 15px;
+            width: 18px;
+            height: 18px;
+            color: #8c827c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            transition: color 0.2s ease;
+        }
+
+        .input-icon svg {
+            width: 18px;
+            height: 18px;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .form-group input {
+            width: 100%;
+
+            padding: 14px 16px 14px 44px;
+
+            border: 1px solid #ddd;
+            border-radius: 10px;
+
+            font-size: 14px;
+
+            outline: none;
+
+            transition: 0.2s;
+        }
+
+        .form-group input[type="password"],
+        .form-group input[type="text"].password-input {
+            padding-right: 44px;
+        }
+
+        .toggle-password-btn {
+            position: absolute;
+            right: 12px;
+            background: transparent;
+            border: none;
+            color: #8c827c;
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.2s ease, background 0.2s ease;
+        }
+
+        .toggle-password-btn:hover {
+            color: #7b1e1e;
+            background: rgba(123, 30, 30, 0.06);
+        }
+
+        .toggle-password-btn svg {
+            width: 18px;
+            height: 18px;
+            stroke: currentColor;
+            stroke-width: 1.8;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .form-group input:focus {
+            border-color: #7b1e1e;
+
+            box-shadow:
+                0 0 0 3px rgba(123, 30, 30, 0.08);
+        }
+
+        .input-wrapper:focus-within .input-icon {
+            color: #7b1e1e;
+        }
+
+        .login-button {
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+            border-radius: 10px;
+
+            background: #7b1e1e;
+            color: white;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        .login-button:hover {
+            background: #641717;
+        }
+
+        .footer-text {
+            text-align: center;
+
+            margin-top: 25px;
+
+            color: #999;
+
+            font-size: 12px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .login-left img,
+            .login-left p {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .login-container {
+                flex-direction: column;
+            }
+
+            .login-left,
+            .login-right {
+                width: 100%;
+            }
+
+            .login-left {
+                padding: 35px;
+            }
+
+            .login-right {
+                padding: 40px 30px;
+            }
+
+        }

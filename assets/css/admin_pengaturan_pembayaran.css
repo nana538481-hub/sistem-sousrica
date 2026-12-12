@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: #f7f3ef;
+    color: #333;
+    min-height: 100vh;
+}
+
+.main-content {
+    min-height: 100vh;
+    padding: 35px;
+}
+
+
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-title h1 {
+    color: #7b1e1e;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.page-title p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Layout Grid 2 Kolom Agar Sisi Kanan Tidak Kosong */
+.payment-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #ede5df;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #7b1e1e;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.5;
+    font-size: 13.5px;
+    margin-bottom: 20px;
+}
+
+.preview {
+    margin: 15px 0;
+    min-height: 220px;
+    padding: 20px;
+    border: 2px dashed #d9cdc5;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #faf9f7;
+    transition: 0.2s;
+}
+
+.preview:hover {
+    border-color: #7b1e1e;
+}
+
+.preview img {
+    max-width: 100%;
+    max-height: 240px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background: #fff;
+    padding: 6px;
+    border: 1px solid #eee;
+}
+
+.empty {
+    color: #888;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 13.5px;
+}
+
+label {
+    display: block;
+    margin: 20px 0 8px;
+    font-weight: 700;
+    font-size: 13px;
+    color: #443c38;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d9cdc5;
+    border-radius: 10px;
+    background: #faf9f7;
+    font-size: 13.5px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.2s;
+    font-family: inherit;
+}
+
+input[type="file"]:hover {
+    background: #fff;
+    border-color: #7b1e1e;
+}
+
+.hint {
+    font-size: 12px;
+    color: #8c827c;
+    margin-top: 6px;
+}
+
+button[type="submit"] {
+    margin-top: 22px;
+    background: #7b1e1e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    width: 100%;
+    transition: 0.2s;
+    box-shadow: 0 4px 12px rgba(123, 30, 30, 0.2);
+    font-family: inherit;
+}
+
+button[type="submit"]:hover {
+    background: #601515;
+}
+
+/* Sisi Kanan: Panel Informasi & Panduan */
+.info-panel {
+    background: linear-gradient(135deg, #7b1e1e, #5a1414);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(123, 30, 30, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.info-panel h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-panel p {
+    font-size: 13.5px;
+    line-height: 1.6;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.info-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 14px;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+}
+
+.info-item span.icon {
+    font-size: 16px;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #4ade80;
+}
+
+.message {
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    font-weight: 600;
+}
+
+.success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-left: 4px solid #2e7d32;
+}
+
+.error {
+    background: #fdecec;
+    color: #a52828;
+    border-left: 4px solid #a52828;
+}
+
+@media (max-width: 1000px) {
+    .payment-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .main-content {
+
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .main-content {
+
+        padding: 15px;
+    }
+}

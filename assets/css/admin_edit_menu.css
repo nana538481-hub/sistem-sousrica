@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f3ef;
+    color: #333;
+}
+
+.main-content {
+    min-height: 100vh;
+    padding: 35px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Gaya Tombol Kembali yang Elegan */
+.btn-kembali {
+    display: inline-block;
+    background: #ffffff;
+    color: #7b1e1e;
+    border: 1px solid #ead2d2;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 22px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+.btn-kembali:hover {
+    background: #fbf7f5;
+    border-color: #7b1e1e;
+}
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    color: #7b1e1e;
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.form-container {
+    width: 100%;
+    background: white;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #7b1e1e;
+}
+
+.current-photo {
+    margin-top: 10px;
+}
+
+.current-photo img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.photo-info {
+    color: #888;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+.error-message {
+    background: #fdecec;
+    color: #a52828;
+    border: 1px solid #f2caca;
+    padding: 12px 14px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.btn {
+    padding: 12px 18px;
+    border-radius: 9px;
+    border: none;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: #7b1e1e;
+    color: white;
+}
+
+.btn-cancel {
+    background: #eee3dc;
+    color: #7b1e1e;
+}
+
+.btn-save:hover {
+    background: #651818;
+}
+
+.btn-cancel:hover {
+    background: #e3d2c8;
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 18px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

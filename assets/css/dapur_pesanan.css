@@ -1,0 +1,311 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', Arial, Helvetica, sans-serif;
+            background: #f7f3ef;
+            color: #333;
+            min-height: 100vh;
+        }
+
+.container {
+            min-height: 100vh;
+            padding: 35px;
+        }
+
+        
+
+        /* =========================================================
+           HEADER
+        ========================================================= */
+
+        .page-header {
+            margin-bottom: 25px;
+        }
+
+        .page-header h1 {
+            color: #4f1717;
+            font-size: 28px;
+            margin-bottom: 7px;
+        }
+
+        .page-header p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           SUMMARY
+        ========================================================= */
+
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 25px;
+        }
+
+        .summary-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .summary-card .label {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .summary-card .number {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .summary-card.confirmed {
+            border-left: 5px solid #2563eb;
+        }
+
+        .summary-card.processing {
+            border-left: 5px solid #7c3aed;
+        }
+
+        .summary-card.ready {
+            border-left: 5px solid #059669;
+        }
+
+        /* =========================================================
+           ORDER LIST
+        ========================================================= */
+
+        .order-list {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .order-card {
+            background: white;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+        }
+
+        .order-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+
+        .order-info h2 {
+            color: #7b1e1e;
+            font-size: 19px;
+            margin-bottom: 7px;
+        }
+
+        .order-info p {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 7px;
+        }
+
+        .table-number {
+            display: inline-block;
+            background: #7b1e1e;
+            color: white;
+            padding: 7px 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .table-number.order-type-dine-in {
+            background: #7b1e1e;
+            color: #ffffff;
+        }
+
+        .table-number.order-type-takeaway {
+            background: #b45309;
+            color: #ffffff;
+        }
+
+        /* =========================================================
+           STATUS
+        ========================================================= */
+
+        .status {
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .status-confirmed {
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+
+        .status-processing {
+            background: #f5f3ff;
+            color: #6d28d9;
+        }
+
+        /* =========================================================
+           DETAIL
+        ========================================================= */
+
+        .order-detail {
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+        }
+
+        .order-detail-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 12px;
+        }
+
+        .menu-item {
+            padding: 11px 0;
+            border-bottom: 1px dashed #eee;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .menu-name {
+            font-size: 15px;
+            color: #333;
+        }
+
+        .menu-qty {
+            color: #777;
+            font-size: 14px;
+            margin-left: 8px;
+            font-weight: bold;
+        }
+
+        .item-note {
+            margin-top: 5px;
+            font-size: 12px;
+            color: #b45309;
+        }
+
+        /* =========================================================
+           CATATAN
+        ========================================================= */
+
+        .order-note {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #92400e;
+        }
+
+        /* =========================================================
+           ACTION
+        ========================================================= */
+
+        .order-action {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 18px;
+        }
+
+        .order-action button {
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            padding: 11px 18px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .btn-process {
+            background: #7b1e1e;
+            color: white;
+        }
+
+        .btn-process:hover {
+            background: #641818;
+        }
+
+        .btn-ready {
+            background: #059669;
+            color: white;
+        }
+
+        .btn-ready:hover {
+            background: #047857;
+        }
+
+        /* =========================================================
+           EMPTY
+        ========================================================= */
+
+        .empty {
+            background: white;
+            border-radius: 14px;
+            padding: 55px 20px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+        }
+
+        .empty-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .empty h3 {
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        .empty p {
+            color: #999;
+            font-size: 14px;
+        }
+
+        /* =========================================================
+           RESPONSIVE
+        ========================================================= */
+
+        @media (max-width: 700px) {
+
+            
+
+            .container {
+                
+                padding: 20px 15px;
+            }
+
+            .summary {
+                grid-template-columns: 1fr;
+            }
+
+            .order-top {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .order-action {
+                justify-content: stretch;
+            }
+
+            .order-action form,
+            .order-action button {
+                width: 100%;
+            }
+        }

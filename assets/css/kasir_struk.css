@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f2f2;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+/* =========================
+   TOMBOL AKSI
+========================= */
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.actions button,
+.actions a {
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 18px;
+    background: #7b1e1e;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.actions .secondary {
+    background: #555;
+}
+
+/* =========================
+   KERTAS STRUK
+========================= */
+.receipt {
+    width: 80mm;
+    max-width: calc(100% - 24px);
+    margin: 0 auto 30px;
+    padding: 6mm 5mm;
+    background: white;
+    box-shadow: 0 2px 12px #0001;
+    overflow-wrap: anywhere;
+}
+
+.center {
+    text-align: center;
+}
+
+.restaurant-name {
+    margin: 0 0 4px;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    margin: 0 0 10px;
+    font-size: 12px;
+    color: #444;
+}
+
+.rule {
+    border: 0;
+    border-top: 1px dashed #666;
+    margin: 10px 0;
+}
+
+/* =========================
+   INFORMASI TRANSAKSI
+========================= */
+.meta-row,
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 6px 0;
+    line-height: 1.35;
+}
+
+.meta-row span:first-child,
+.summary-row span:first-child {
+    flex-shrink: 0;
+}
+
+.meta-row span:last-child,
+.summary-row span:last-child {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.section-title {
+    margin: 10px 0 8px;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 0.4px;
+}
+
+/* =========================
+   RINCIAN MENU
+========================= */
+.item {
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+.item:last-of-type {
+    border-bottom: 0;
+}
+
+.item-name {
+    font-weight: bold;
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+.item-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 3px;
+    color: #333;
+}
+
+.item-detail span:last-child {
+    text-align: right;
+}
+
+/* =========================
+   TOTAL
+========================= */
+.total {
+    font-size: 15px;
+    font-weight: bold;
+    padding-top: 8px;
+    margin-top: 8px;
+    border-top: 1px dashed #666;
+}
+
+/* =========================
+   STATUS PEMBAYARAN
+========================= */
+.status {
+    margin: 12px 0;
+    padding: 7px 8px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.status.paid {
+    border: 1.5px solid #222;
+}
+
+.status.pending {
+    border: 1px dashed #666;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.thanks {
+    margin-top: 14px;
+    line-height: 1.55;
+    font-size: 12px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width: 480px) {
+    .actions {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .receipt {
+        max-width: calc(100% - 16px);
+        padding: 5mm 4mm;
+    }
+}
+
+/* =========================
+   MODE CETAK BROWSER / PRINTER
+========================= */
+@media print {
+    @page {
+        margin: 4mm;
+    }
+
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #111111 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 12px;
+        line-height: 1.4;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .actions {
+        display: none !important;
+    }
+
+    .receipt {
+        width: 80mm;
+        max-width: 100%;
+        margin: 0 auto !important;
+        padding: 3mm 2mm !important;
+        background: #ffffff !important;
+        color: #111111 !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .restaurant-name {
+        font-size: 18px;
+        margin-bottom: 3px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+        margin-bottom: 8px;
+        color: #222222;
+    }
+
+    .rule {
+        border-top: 1px dashed #333333;
+        margin: 7px 0;
+    }
+
+    .meta-row,
+    .summary-row {
+        margin: 4px 0;
+    }
+
+    .item {
+        padding: 6px 0;
+        border-bottom: 1px dotted #999999;
+    }
+
+    .total {
+        font-size: 14px;
+        padding-top: 7px;
+        margin-top: 7px;
+        border-top: 1px dashed #333333;
+    }
+
+    .status {
+        margin: 10px 0;
+        padding: 6px;
+        border-color: #111111;
+    }
+
+    .status.paid {
+        border: 1.5px solid #111111;
+    }
+
+    .thanks {
+        margin-top: 12px;
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .item,
+    .summary-row,
+    .meta-row,
+    .status,
+    .thanks {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+}
+
+body.is-popup {
+    background: transparent;
+}
+
+body.is-popup .actions {
+    padding: 14px 20px;
+}

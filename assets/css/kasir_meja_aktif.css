@@ -1,0 +1,128 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5f2;
+            color: #333;
+            min-height: 100vh;
+        }
+
+.main {
+            min-height: 100vh;
+        }
+
+        
+
+        .header {
+            background: #7b1e1e;
+            color: white;
+            padding: 22px 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .header p {
+            margin: 6px 0 0;
+            opacity: .85;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 25px;
+            text-decoration: none;
+            color: #7b1e1e;
+            font-weight: bold;
+        }
+
+        .meja-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .meja-card {
+            background: white;
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 5px 18px rgba(0,0,0,.08);
+            border: 1px solid #eee;
+        }
+
+        .meja-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .meja-title h2 {
+            margin: 0;
+            color: #7b1e1e;
+            font-size: 24px;
+        }
+
+        .badge {
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .badge-proses {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .badge-bayar {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .info {
+            margin-bottom: 18px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            color: #666;
+        }
+
+        .info-row strong {
+            color: #333;
+        }
+
+        .btn-detail {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #7b1e1e;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .btn-detail:hover {
+            background: #641818;
+        }
+
+        .empty {
+            background: white;
+            border-radius: 16px;
+            padding: 50px 20px;
+            text-align: center;
+            color: #777;
+        }
